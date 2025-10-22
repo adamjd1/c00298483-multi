@@ -1,0 +1,94 @@
+allow_embedding: false
+correct_dependency_ids: {}
+db_schema:
+  articles:
+    client: full
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      name: title
+      type: string
+    - admin_ui: {order: 1, width: 200}
+      name: content
+      type: string
+    - admin_ui: {order: 2, width: 200}
+      name: image
+      type: media
+    - admin_ui: {order: 3, width: 200}
+      name: created
+      type: datetime
+    - admin_ui: {order: 4, width: 200}
+      name: updated
+      type: datetime
+    - admin_ui: {order: 5, width: 200}
+      name: category
+      target: categories
+      type: link_single
+    server: full
+    title: Articles
+  categories:
+    client: full
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      name: name
+      type: string
+    server: full
+    title: Categories
+dependencies: []
+exported_table_schema:
+- client: full
+  columns:
+    0TXSJl8I2g8=:
+      admin_ui: {order: 3, width: 200}
+      name: created
+      type: datetime
+    AsiEbYxSB6I=:
+      admin_ui: {order: 5, width: 200}
+      backend: anvil.tables.Row
+      name: category
+      table_id: 1020142
+      type: liveObject
+    D6XKS8GZrO4=:
+      admin_ui: {order: 2, width: 200}
+      name: image
+      type: media
+    GFHDVq7PzVI=:
+      admin_ui: {order: 0, width: 200}
+      name: title
+      type: string
+    Uw6o1atAEJA=:
+      admin_ui: {order: 4, width: 200}
+      name: updated
+      type: datetime
+    z2pIk_9JeB8=:
+      admin_ui: {order: 1, width: 200}
+      name: content
+      type: string
+  id: 1020141
+  name: Articles
+  python_name: articles
+  server: full
+- client: full
+  columns:
+    M7rh6Pv8By8=:
+      admin_ui: {order: 0, width: 200}
+      name: name
+      type: string
+  id: 1020142
+  name: Categories
+  python_name: categories
+  server: full
+metadata: {description: 'A news app developed with anvil for Cloud Development CA1 ', title: C00298483 News}
+name: C00298483news 1
+package_name: C00298483news_1
+renamed: true
+runtime_options:
+  client_version: '3'
+  server_spec: {base: python310-minimal}
+  server_version: python3-sandbox
+  version: 2
+services:
+- client_config: {}
+  server_config: {}
+  source: /runtime/services/tables.yml
+startup: {module: Homepage, type: form}
+startup_form: null

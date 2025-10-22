@@ -1,0 +1,13 @@
+unique_ids:
+  assets:
+    standard-page.html: 7JWNFVEKXGRIYH7HCKCEAD6T7XH7HZWU
+    theme.css: CJ2Y45VBRKI7DNQUMU5JTI3IEDXNJHLF
+  forms:
+    ArticleEdit: '1761077785970628825601875.3855'
+    ArticleView: '1761090676931603953059178.2334'
+    Homepage: BXMYEKCCDYCXMB7YOIX47QNNEUCJKKAD
+    Homepage.ItemTemplate1: '1761091614031142010610709.70312'
+  modules: {}
+  scripts: {}
+  server_modules:
+    ServerModule1: '1761093457129329036101701.60315'
