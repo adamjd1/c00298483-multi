@@ -1,5 +1,8 @@
 from ._anvil_designer import HomepageTemplate
 from anvil import *
+import anvil.google.auth, anvil.google.drive
+from anvil.google.drive import app_files
+import anvil.users
 import anvil.server
 import anvil.tables as tables
 import anvil.tables.query as q
@@ -10,8 +13,9 @@ from ..ArticleEdit import ArticleEdit
 class Homepage(HomepageTemplate):
   def __init__(self, **properties):
     self.init_components(**properties)
+    anvil.users.login_with_form()  # ADD THIS LINE
     self.refresh_articles()
-    # Set an event handler on the RepeatingPanel (our 'articles_panel')
+    # Set an event handler on the RepeatingPanel
     self.articles_panel.set_event_handler("x-delete-article", self.delete_article)
 
   def refresh_articles(self):
