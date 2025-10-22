@@ -9,13 +9,12 @@ import anvil.tables.query as q
 from anvil.tables import app_tables
 from ..ArticleEdit import ArticleEdit
 
-
 class Homepage(HomepageTemplate):
   def __init__(self, **properties):
     self.init_components(**properties)
-    anvil.users.login_with_form()  # ADD THIS LINE
+    anvil.users.login_with_form()
     self.refresh_articles()
-    # Set an event handler on the RepeatingPanel
+    # Set an event handler on RepeatingPanel
     self.articles_panel.set_event_handler("x-delete-article", self.delete_article)
 
   def refresh_articles(self):
@@ -36,4 +35,4 @@ class Homepage(HomepageTemplate):
   def delete_article(self, article, **event_args):
     # Delete the article
     anvil.server.call("delete_article", article)
-    self.refresh_articles()  # Refresh to remove the deleted article
+    self.refresh_articles()  # Refresh to remov

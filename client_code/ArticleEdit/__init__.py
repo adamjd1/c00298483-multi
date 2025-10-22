@@ -14,12 +14,12 @@ class ArticleEdit(ArticleEditTemplate):
     self.init_components(**properties)
     self.item = item if item is not None else {}
 
-    # Set up categories dropdown
+    # dropdown
     self.categories = [(cat["name"], cat) for cat in app_tables.categories.search()]
     self.category_box.items = self.categories
 
   def save_button_click(self, **event_args):
-    # CAPTURE ALL DATA WHEN SAVE IS CLICKED
+    # manual data capture when save = clicked
     self.item["title"] = self.title_box.text
     self.item["content"] = self.content_box.text
     self.item["category"] = self.category_box.selected_value

@@ -34,7 +34,7 @@ class ArticleView(ArticleViewTemplate):
       self.image_1.visible = False
 
   def edit_article_button_click(self, **event_args):
-    # Create a copy of the existing article from the Data Table
+    # Create a copy of the existing article
     article_copy = dict(self.item)
     # alert displaying theArticleEdit Form
     # set `self.item` part ArticleEdit to copy to be updated
@@ -48,7 +48,7 @@ class ArticleView(ArticleViewTemplate):
     if save_clicked:
       anvil.server.call("update_article", self.item, article_copy)
 
-      # MANUALLY refresh the article display
+      #manually refresh the article display
       self.item = self.item  # item setter to update the display
 
   def delete_article_button_click(self, **event_args):
