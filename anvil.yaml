@@ -108,8 +108,8 @@ exported_table_schema:
   python_name: categories
   server: full
 metadata: {description: 'A news app developed with anvil for Cloud Development CA1 ', title: C00298483 News}
-name: C00298483news 1
-package_name: C00298483news_1
+name: C00298483-multi
+package_name: C00298483_multi
 renamed: true
 runtime_options:
   client_version: '3'

@@ -27,10 +27,10 @@ class Homepage(HomepageTemplate):
       content=ArticleEdit(item=new_article),
       title="Add Article",
       large=True,
-      buttons=[("Save", True), ("Cancel", False)],
+      buttons=[("Save", True), ("Cancel", False)]
     )
     if save_clicked:
-      anvil.server.call("add_article", new_article)
+      anvil.server.call('add_article', new_article)  # Now matches the server function
       self.refresh_articles()
 
   def delete_article(self, article, **event_args):

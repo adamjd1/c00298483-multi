@@ -30,3 +30,7 @@ class ArticleEdit(ArticleEditTemplate):
 
   def image_uploader_change(self, file, **event_args):
     self.item["image"] = file
+
+def __init__(self, item=None, **properties):
+  self.init_components(**properties)
+  self.item = item if item is not None else {}
